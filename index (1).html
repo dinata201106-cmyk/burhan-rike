@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Wedding of Burhan &amp; Rike</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Wedding of Burhan &amp; Rike">
+<meta property="og:description" content="Sabtu, 19 Desember 2026">
+<meta property="og:image" content="https://dinata201106-cmyk.github.io/garin-bini/preview.jpg">
+<meta property="og:url" content="https://dinata201106-cmyk.github.io/garin-bini/">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff6ee;--bg2:#fcebe1;--ink:#34443d;--mute:#5d6d65;--gold:#a47c3a;--rose:#cf6a62;--sage:#4a6b5a;--line:rgba(164,124,58,.4);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:linear-gradient(180deg,#fff8f1,#fdeadf) fixed;color:var(--ink);font:300 16px/1.7 Jost,system-ui,sans-serif;text-align:center;overflow-x:hidden}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;margin:0}
+section{padding:72px 24px;max-width:560px;margin:0 auto}
+section.alt{max-width:none;background:var(--bg2)}
+section.alt>div{max-width:560px;margin:0 auto}
+h2{font-size:2.3rem;font-style:italic;margin-bottom:8px}
+p{margin:0 0 14px;color:var(--mute)}
+.orn{display:block;width:90px;height:1px;background:var(--gold);margin:22px auto;position:relative}
+.orn::after{content:"";position:absolute;left:50%;top:-4px;width:8px;height:8px;background:var(--gold);transform:translateX(-50%) rotate(45deg)}
+/* cover */
+#cover{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px;background:radial-gradient(circle at 15% 10%,rgba(255,200,185,.7),transparent 45%),radial-gradient(circle at 90% 90%,rgba(200,230,212,.7),transparent 45%),linear-gradient(180deg,#fffaf4,#fdeadf);transition:transform .9s cubic-bezier(.7,0,.2,1)}
+#cover.open{transform:translateY(-100%)}
+.frame{border:1px solid var(--line);padding:44px 26px;max-width:380px;width:100%;position:relative}
+.frame::before{content:"";position:absolute;inset:7px;border:1px solid rgba(164,124,58,.3);pointer-events:none}
+.small{font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.names{font-size:3.2rem;line-height:1.05;font-style:italic;margin:18px 0 6px}
+.names i{display:block;font-size:1.6rem;color:var(--gold);margin:2px 0}
+.to{margin-top:26px;font-size:.9rem}
+.to b{display:block;font:500 1.25rem "Cormorant Garamond",serif;color:var(--ink);margin-top:2px}
+button,.btn{font:400 .85rem Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--sage);border:0;padding:13px 28px;border-radius:40px;cursor:pointer;text-decoration:none;display:inline-block;transition:background .2s}
+button:hover,.btn:hover{background:var(--rose)}
+button:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+button.ghost,.btn.ghost{background:none;color:var(--sage);border:1px solid var(--sage)}
+button.ghost:hover,.btn.ghost:hover{background:rgba(74,107,90,.1)}
+/* hero */
+#hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:radial-gradient(circle at 85% 8%,rgba(255,190,175,.45),transparent 48%),radial-gradient(circle at 8% 92%,rgba(200,230,212,.55),transparent 48%);max-width:none}
+#hero .names{font-size:clamp(3.4rem,15vw,5.2rem)}
+.date{font:400 1.2rem "Cormorant Garamond",serif;letter-spacing:.12em}
+/* quote */
+.quote{font:italic 1.35rem/1.6 "Cormorant Garamond",serif;color:var(--ink)}
+.src{font-size:.85rem;color:var(--gold)}
+/* couple */
+.person{margin:34px 0}
+.photo{width:170px;height:220px;margin:0 auto 18px;border-radius:85px 85px 8px 8px;border:1px solid var(--gold);background:linear-gradient(160deg,#fbe0d4,#fdf1e8);display:grid;place-items:center;color:var(--gold);font-size:.8rem;overflow:hidden;padding:6px}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:80px 80px 4px 4px}
+.person h3{font-size:2rem;font-style:italic}
+.amp{font:italic 3rem "Cormorant Garamond",serif;color:var(--rose)}
+/* countdown */
+.cd{display:flex;justify-content:center;gap:12px;margin-top:22px}
+.cd div{width:74px;padding:14px 0;border:1px solid var(--line);border-radius:6px}
+.cd b{display:block;font:400 2rem/1 "Cormorant Garamond",serif;color:var(--gold)}
+.cd span{font-size:.7rem;color:var(--mute)}
+/* events */
+.card{border:1px solid var(--line);border-radius:6px;padding:30px 22px;margin:22px 0;background:rgba(255,255,255,.7)}
+.card h3{font-size:1.9rem;font-style:italic;color:var(--rose)}
+.card .t{color:var(--ink);margin:6px 0}
+/* gallery */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:24px}
+.grid div{aspect-ratio:3/4;border-radius:6px;background:linear-gradient(150deg,#fbe0d4,#fdf1e8);border:1px solid var(--line);display:grid;place-items:center;color:var(--gold);font-size:.8rem;overflow:hidden}
+.grid div:nth-child(1),.grid div:nth-child(4){aspect-ratio:3/3.6}
+.grid img{width:100%;height:100%;object-fit:cover}
+/* forms */
+form{display:grid;gap:12px;text-align:left;margin-top:22px}
+label{font-size:.85rem;color:var(--mute)}
+input,select,textarea{width:100%;margin-top:4px;padding:12px 14px;font:300 1rem Jost,sans-serif;color:var(--ink);background:rgba(255,255,255,.85);border:1px solid var(--line);border-radius:6px}
+select option{color:#222}
+.gift{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;border:1px solid var(--line);border-radius:6px;padding:16px;margin:12px 0}
+.gift b{display:block;font:500 1.15rem "Cormorant Garamond",serif;color:var(--ink)}
+.gift small{color:var(--mute)}
+.gift button{padding:9px 16px;font-size:.72rem;flex:none}
+footer{padding:56px 24px calc(56px + env(safe-area-inset-bottom,0px));color:var(--mute)}
+footer .names{font-size:2.4rem}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);background:var(--sage);color:#fff;padding:10px 20px;border-radius:30px;font-size:.85rem;opacity:0;transition:.3s;z-index:60;pointer-events:none}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.photo,.card,.grid div,.cd div,.gift{box-shadow:0 12px 26px rgba(160,100,80,.16),inset 0 1px 0 rgba(255,255,255,.8)}
+.cd div{background:rgba(255,255,255,.65)}
+.js .rv{opacity:0;transform:translateY(46px) scale(.88);transition:opacity .7s ease,transform .9s cubic-bezier(.34,1.56,.64,1);transition-delay:var(--d,0s)}
+.js .rv.zoom{transform:scale(.55)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){#cover{transition:none}html{scroll-behavior:auto}}
+
+/* hiasan tepi */
+#deco{position:fixed;inset:0;z-index:51;pointer-events:none}
+#deco::before,#deco::after{content:"";position:absolute;border:1px solid var(--line)}
+#deco::before{inset:calc(10px + env(safe-area-inset-top,0px)) 10px calc(10px + env(safe-area-inset-bottom,0px))}
+#deco::after{inset:calc(16px + env(safe-area-inset-top,0px)) 16px calc(16px + env(safe-area-inset-bottom,0px));border-color:rgba(164,124,58,.2)}
+#deco i{position:absolute;width:clamp(104px,30vw,150px);aspect-ratio:300/230;background:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20300%20230'%3E%3Cpath%20d='M10%2040C90%2010%20170%2060%20270%2040'%20fill='none'%20stroke='%23628a72'%20stroke-width='2'/%3E%3Cpath%20d='M0%200Q12%20-7%2024%200Q12%207%200%200'%20transform='translate(40%2032)%20rotate(-56)'%20fill='%23628a72'/%3E%3Cpath%20d='M0%200Q14%20-7%2027%200Q14%207%200%200'%20transform='translate(40%2032)%20rotate(40)'%20fill='%2396b996'/%3E%3Cpath%20d='M0%200Q12%20-7%2024%200Q12%207%200%200'%20transform='translate(70%2030)%20rotate(-47)'%20fill='%23628a72'/%3E%3Cpath%20d='M0%200Q11%20-7%2021%200Q11%207%200%200'%20transform='translate(70%2030)%20rotate(49)'%20fill='%23628a72'/%3E%3Cpath%20d='M0%200Q12%20-7%2024%200Q12%207%200%200'%20transform='translate(101%2032)%20rotate(-42)'%20fill='%23628a72'/%3E%3Cpath%20d='M0%200Q13%20-7%2027%200Q13%207%200%200'%20transform='translate(101%2032)%20rotate(54)'%20fill='%2378a087'/%3E%3Cpath%20d='M0%200Q12%20-7%2023%200Q12%207%200%200'%20transform='translate(132%2036)%20rotate(-40)'%20fill='%2378a087'/%3E%3Cpath%20d='M0%200Q10%20-7%2020%200Q10%207%200%200'%20transform='translate(132%2036)%20rotate(56)'%20fill='%23628a72'/%3E%3Cpath%20d='M0%200Q13%20-7%2025%200Q13%207%200%200'%20transform='translate(165%2041)%20rotate(-41)'%20fill='%23628a72'/%3E%3Cpath%20d='M0%200Q14%20-7%2029%200Q14%207%200%200'%20transform='translate(165%2041)%20rotate(55)'%20fill='%2396b996'/%3E%3Cpath%20d='M0%200Q13%20-7%2025%200Q13%207%200%200'%20transform='translate(198%2044)%20rotate(-45)'%20fill='%23628a72'/%3E%3Cpath%20d='M0%200Q13%20-7%2025%200Q13%207%200%200'%20transform='translate(198%2044)%20rotate(51)'%20fill='%23628a72'/%3E%3Cpath%20d='M0%200Q10%20-7%2019%200Q10%207%200%200'%20transform='translate(233%2045)%20rotate(-52)'%20fill='%23628a72'/%3E%3Cpath%20d='M0%200Q10%20-7%2020%200Q10%207%200%200'%20transform='translate(233%2045)%20rotate(44)'%20fill='%2378a087'/%3E%3Cpath%20d='M24%2010C10%2080%2050%20150%2030%20215'%20fill='none'%20stroke='%23628a72'%20stroke-width='2'/%3E%3Cpath%20d='M0%200Q11%20-7%2021%200Q11%207%200%200'%20transform='translate(21%2036)%20rotate(43)'%20fill='%2378a087'/%3E%3Cpath%20d='M0%200Q12%20-7%2025%200Q12%207%200%200'%20transform='translate(21%2036)%20rotate(139)'%20fill='%2396b996'/%3E%3Cpath%20d='M0%200Q11%20-7%2022%200Q11%207%200%200'%20transform='translate(22%2062)%20rotate(37)'%20fill='%23628a72'/%3E%3Cpath%20d='M0%200Q14%20-7%2027%200Q14%207%200%200'%20transform='translate(22%2062)%20rotate(133)'%20fill='%23628a72'/%3E%3Cpath%20d='M0%200Q11%20-7%2021%200Q11%207%200%200'%20transform='translate(25%2088)%20rotate(33)'%20fill='%2396b996'/%3E%3Cpath%20d='M0%200Q12%20-7%2024%200Q12%207%200%200'%20transform='translate(25%2088)%20rotate(129)'%20fill='%23628a72'/%3E%3Cpath%20d='M0%200Q10%20-7%2020%200Q10%207%200%200'%20transform='translate(29%20114)%20rotate(33)'%20fill='%23628a72'/%3E%3Cpath%20d='M0%200Q11%20-7%2022%200Q11%207%200%200'%20transform='translate(29%20114)%20rotate(129)'%20fill='%23628a72'/%3E%3Cpath%20d='M0%200Q14%20-7%2029%200Q14%207%200%200'%20transform='translate(33%20140)%20rotate(35)'%20fill='%2378a087'/%3E%3Cpath%20d='M0%200Q13%20-7%2026%200Q13%207%200%200'%20transform='translate(33%20140)%20rotate(131)'%20fill='%2396b996'/%3E%3Cpath%20d='M0%200Q13%20-7%2026%200Q13%207%200%200'%20transform='translate(36%20165)%20rotate(40)'%20fill='%23628a72'/%3E%3Cpath%20d='M0%200Q11%20-7%2022%200Q11%207%200%200'%20transform='translate(36%20165)%20rotate(136)'%20fill='%2378a087'/%3E%3Cpath%20d='M0%200Q12%20-7%2025%200Q12%207%200%200'%20transform='translate(35%20190)%20rotate(49)'%20fill='%2378a087'/%3E%3Cpath%20d='M0%200Q12%20-7%2023%200Q12%207%200%200'%20transform='translate(35%20190)%20rotate(145)'%20fill='%2396b996'/%3E%3Cpath%20d='M20%2030C70%2070%20110%20110%20150%20150'%20fill='none'%20stroke='%23628a72'%20stroke-width='2'/%3E%3Cpath%20d='M0%200Q10%20-7%2019%200Q10%207%200%200'%20transform='translate(49%2054)%20rotate(-7)'%20fill='%2378a087'/%3E%3Cpath%20d='M0%200Q11%20-7%2023%200Q11%207%200%200'%20transform='translate(49%2054)%20rotate(89)'%20fill='%2378a087'/%3E%3Cpath%20d='M0%200Q9%20-7%2018%200Q9%207%200%200'%20transform='translate(76%2078)%20rotate(-5)'%20fill='%2378a087'/%3E%3Cpath%20d='M0%200Q10%20-7%2020%200Q10%207%200%200'%20transform='translate(76%2078)%20rotate(91)'%20fill='%23628a72'/%3E%3Cpath%20d='M0%200Q10%20-7%2019%200Q10%207%200%200'%20transform='translate(101%20102)%20rotate(-4)'%20fill='%2378a087'/%3E%3Cpath%20d='M0%200Q10%20-7%2021%200Q10%207%200%200'%20transform='translate(101%20102)%20rotate(92)'%20fill='%2378a087'/%3E%3Cpath%20d='M0%200Q11%20-7%2022%200Q11%207%200%200'%20transform='translate(126%20126)%20rotate(-3)'%20fill='%2396b996'/%3E%3Cpath%20d='M0%200Q9%20-7%2019%200Q9%207%200%200'%20transform='translate(126%20126)%20rotate(93)'%20fill='%2396b996'/%3E%3Cg%20transform='translate(70%2060)%20rotate(10)'%20fill='%23f0a098'%20stroke='%23d77c75'%20stroke-width='1'%3E%3Cellipse%20cx='18.7'%20cy='0'%20rx='17.7'%20ry='11.6'%20transform='rotate(0)'/%3E%3Cellipse%20cx='18.7'%20cy='0'%20rx='17.7'%20ry='11.6'%20transform='rotate(60)'/%3E%3Cellipse%20cx='18.7'%20cy='0'%20rx='17.7'%20ry='11.6'%20transform='rotate(120)'/%3E%3Cellipse%20cx='18.7'%20cy='0'%20rx='17.7'%20ry='11.6'%20transform='rotate(180)'/%3E%3Cellipse%20cx='18.7'%20cy='0'%20rx='17.7'%20ry='11.6'%20transform='rotate(240)'/%3E%3Cellipse%20cx='18.7'%20cy='0'%20rx='17.7'%20ry='11.6'%20transform='rotate(300)'/%3E%3C/g%3E%3Ccircle%20cx='70'%20cy='60'%20r='6.8'%20fill='%23f8d070'/%3E%3Cg%20transform='translate(150%2040)%20rotate(30)'%20fill='%23f7c4a0'%20stroke='%23e0a07a'%20stroke-width='1'%3E%3Cellipse%20cx='13.2'%20cy='0'%20rx='12.5'%20ry='8.2'%20transform='rotate(0)'/%3E%3Cellipse%20cx='13.2'%20cy='0'%20rx='12.5'%20ry='8.2'%20transform='rotate(60)'/%3E%3Cellipse%20cx='13.2'%20cy='0'%20rx='12.5'%20ry='8.2'%20transform='rotate(120)'/%3E%3Cellipse%20cx='13.2'%20cy='0'%20rx='12.5'%20ry='8.2'%20transform='rotate(180)'/%3E%3Cellipse%20cx='13.2'%20cy='0'%20rx='12.5'%20ry='8.2'%20transform='rotate(240)'/%3E%3Cellipse%20cx='13.2'%20cy='0'%20rx='12.5'%20ry='8.2'%20transform='rotate(300)'/%3E%3C/g%3E%3Ccircle%20cx='150'%20cy='40'%20r='4.8'%20fill='%23f8d070'/%3E%3Cg%20transform='translate(38%20140)%20rotate(5)'%20fill='%23fcd68c'%20stroke='%23e0b25e'%20stroke-width='1'%3E%3Cellipse%20cx='14.9'%20cy='0'%20rx='14.0'%20ry='9.2'%20transform='rotate(0)'/%3E%3Cellipse%20cx='14.9'%20cy='0'%20rx='14.0'%20ry='9.2'%20transform='rotate(60)'/%3E%3Cellipse%20cx='14.9'%20cy='0'%20rx='14.0'%20ry='9.2'%20transform='rotate(120)'/%3E%3Cellipse%20cx='14.9'%20cy='0'%20rx='14.0'%20ry='9.2'%20transform='rotate(180)'/%3E%3Cellipse%20cx='14.9'%20cy='0'%20rx='14.0'%20ry='9.2'%20transform='rotate(240)'/%3E%3Cellipse%20cx='14.9'%20cy='0'%20rx='14.0'%20ry='9.2'%20transform='rotate(300)'/%3E%3C/g%3E%3Ccircle%20cx='38'%20cy='140'%20r='5.4'%20fill='%23f8d070'/%3E%3Cg%20transform='translate(115%20105)%20rotate(20)'%20fill='%23fff0ea'%20stroke='%23e8c9c0'%20stroke-width='1'%3E%3Cellipse%20cx='11.0'%20cy='0'%20rx='10.4'%20ry='6.8'%20transform='rotate(0)'/%3E%3Cellipse%20cx='11.0'%20cy='0'%20rx='10.4'%20ry='6.8'%20transform='rotate(60)'/%3E%3Cellipse%20cx='11.0'%20cy='0'%20rx='10.4'%20ry='6.8'%20transform='rotate(120)'/%3E%3Cellipse%20cx='11.0'%20cy='0'%20rx='10.4'%20ry='6.8'%20transform='rotate(180)'/%3E%3Cellipse%20cx='11.0'%20cy='0'%20rx='10.4'%20ry='6.8'%20transform='rotate(240)'/%3E%3Cellipse%20cx='11.0'%20cy='0'%20rx='10.4'%20ry='6.8'%20transform='rotate(300)'/%3E%3C/g%3E%3Ccircle%20cx='115'%20cy='105'%20r='4.0'%20fill='%23f8d070'/%3E%3Cg%20transform='translate(215%2048)%20rotate(15)'%20fill='%23f0a098'%20stroke='%23d77c75'%20stroke-width='1'%3E%3Cellipse%20cx='9.4'%20cy='0'%20rx='8.8'%20ry='5.8'%20transform='rotate(0)'/%3E%3Cellipse%20cx='9.4'%20cy='0'%20rx='8.8'%20ry='5.8'%20transform='rotate(60)'/%3E%3Cellipse%20cx='9.4'%20cy='0'%20rx='8.8'%20ry='5.8'%20transform='rotate(120)'/%3E%3Cellipse%20cx='9.4'%20cy='0'%20rx='8.8'%20ry='5.8'%20transform='rotate(180)'/%3E%3Cellipse%20cx='9.4'%20cy='0'%20rx='8.8'%20ry='5.8'%20transform='rotate(240)'/%3E%3Cellipse%20cx='9.4'%20cy='0'%20rx='8.8'%20ry='5.8'%20transform='rotate(300)'/%3E%3C/g%3E%3Ccircle%20cx='215'%20cy='48'%20r='3.4'%20fill='%23f8d070'/%3E%3Cg%20transform='translate(60%20190)%20rotate(10)'%20fill='%23f7c4a0'%20stroke='%23e0a07a'%20stroke-width='1'%3E%3Cellipse%20cx='8.2'%20cy='0'%20rx='7.8'%20ry='5.1'%20transform='rotate(0)'/%3E%3Cellipse%20cx='8.2'%20cy='0'%20rx='7.8'%20ry='5.1'%20transform='rotate(60)'/%3E%3Cellipse%20cx='8.2'%20cy='0'%20rx='7.8'%20ry='5.1'%20transform='rotate(120)'/%3E%3Cellipse%20cx='8.2'%20cy='0'%20rx='7.8'%20ry='5.1'%20transform='rotate(180)'/%3E%3Cellipse%20cx='8.2'%20cy='0'%20rx='7.8'%20ry='5.1'%20transform='rotate(240)'/%3E%3Cellipse%20cx='8.2'%20cy='0'%20rx='7.8'%20ry='5.1'%20transform='rotate(300)'/%3E%3C/g%3E%3Ccircle%20cx='60'%20cy='190'%20r='3.0'%20fill='%23f8d070'/%3E%3Cg%20transform='translate(168%2092)%20rotate(35)'%20fill='%23fcd68c'%20stroke='%23e0b25e'%20stroke-width='1'%3E%3Cellipse%20cx='7.2'%20cy='0'%20rx='6.8'%20ry='4.4'%20transform='rotate(0)'/%3E%3Cellipse%20cx='7.2'%20cy='0'%20rx='6.8'%20ry='4.4'%20transform='rotate(60)'/%3E%3Cellipse%20cx='7.2'%20cy='0'%20rx='6.8'%20ry='4.4'%20transform='rotate(120)'/%3E%3Cellipse%20cx='7.2'%20cy='0'%20rx='6.8'%20ry='4.4'%20transform='rotate(180)'/%3E%3Cellipse%20cx='7.2'%20cy='0'%20rx='6.8'%20ry='4.4'%20transform='rotate(240)'/%3E%3Cellipse%20cx='7.2'%20cy='0'%20rx='6.8'%20ry='4.4'%20transform='rotate(300)'/%3E%3C/g%3E%3Ccircle%20cx='168'%20cy='92'%20r='2.6'%20fill='%23f8d070'/%3E%3Cg%20fill='%23d6b062'%3E%3Ccircle%20cx='250'%20cy='80'%20r='3'/%3E%3Ccircle%20cx='120'%20cy='160'%20r='3'/%3E%3Ccircle%20cx='24'%20cy='95'%20r='3'/%3E%3Ccircle%20cx='190'%20cy='20'%20r='3'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
+#deco .tl{top:calc(6px + env(safe-area-inset-top,0px));left:6px}
+#deco .tr{top:calc(6px + env(safe-area-inset-top,0px));right:6px;transform:scaleX(-1)}
+#deco .bl{bottom:calc(6px + env(safe-area-inset-bottom,0px));left:6px;transform:scaleY(-1)}
+#deco .br{bottom:calc(6px + env(safe-area-inset-bottom,0px));right:6px;transform:scale(-1)}
+section{position:relative;overflow:hidden}
+section:not(#hero)::before{content:"";position:absolute;top:26px;left:50%;width:160px;height:24px;transform:translateX(-50%);background:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20160%2024'%3E%3Cpath%20d='M10%2012H62M98%2012H150'%20stroke='%23d6b062'%20stroke-width='1.2'%20fill='none'/%3E%3Cpath%20d='M0%200Q8%20-4%2016%200Q8%204%200%200'%20transform='translate(60%2012)%20rotate(-30)'%20fill='%2378a087'/%3E%3Cpath%20d='M0%200Q8%20-4%2016%200Q8%204%200%200'%20transform='translate(60%2012)%20rotate(30)'%20fill='%2396b996'/%3E%3Cpath%20d='M0%200Q8%20-4%2016%200Q8%204%200%200'%20transform='translate(100%2012)%20rotate(-150)'%20fill='%2378a087'/%3E%3Cpath%20d='M0%200Q8%20-4%2016%200Q8%204%200%200'%20transform='translate(100%2012)%20rotate(150)'%20fill='%2396b996'/%3E%3Cg%20transform='translate(80%2012)%20rotate(0)'%20fill='%23f0a098'%20stroke='%23d77c75'%20stroke-width='1'%3E%3Cellipse%20cx='5.0'%20cy='0'%20rx='4.7'%20ry='3.1'%20transform='rotate(0)'/%3E%3Cellipse%20cx='5.0'%20cy='0'%20rx='4.7'%20ry='3.1'%20transform='rotate(60)'/%3E%3Cellipse%20cx='5.0'%20cy='0'%20rx='4.7'%20ry='3.1'%20transform='rotate(120)'/%3E%3Cellipse%20cx='5.0'%20cy='0'%20rx='4.7'%20ry='3.1'%20transform='rotate(180)'/%3E%3Cellipse%20cx='5.0'%20cy='0'%20rx='4.7'%20ry='3.1'%20transform='rotate(240)'/%3E%3Cellipse%20cx='5.0'%20cy='0'%20rx='4.7'%20ry='3.1'%20transform='rotate(300)'/%3E%3C/g%3E%3Ccircle%20cx='80'%20cy='12'%20r='1.8'%20fill='%23f8d070'/%3E%3Ccircle%20cx='10'%20cy='12'%20r='1.8'%20fill='%23d6b062'/%3E%3Ccircle%20cx='150'%20cy='12'%20r='1.8'%20fill='%23d6b062'/%3E%3C/svg%3E") center/contain no-repeat;pointer-events:none}
+#petals{position:fixed;inset:0;z-index:4;pointer-events:none;overflow:hidden}
+#petals i{position:absolute;top:0;border-radius:80% 0 80% 0;opacity:0;animation:fall linear infinite}
+#petals i.r{background:rgba(220,174,164,.85)}#petals i.g{background:rgba(210,182,126,.8)}
+@keyframes fall{0%{transform:translate3d(0,-8vh,0) rotate(0);opacity:0}10%{opacity:.55}50%{transform:translate3d(var(--x,30px),55vh,0) rotate(200deg)}90%{opacity:.45}100%{transform:translate3d(calc(var(--x,30px)*-1),110vh,0) rotate(400deg);opacity:0}}
+</style>
+</head>
+<body>
+<div id="deco" aria-hidden="true"><i class="tl"></i><i class="tr"></i><i class="bl"></i><i class="br"></i></div>
+<div id="petals" aria-hidden="true"></div>
+
+<div id="cover">
+  <div class="frame">
+    <div class="small">Undangan Pernikahan</div>
+    <h1 class="names"><span data-k="p1">Nama Mempelai Pria</span><i>&amp;</i><span data-k="w1">Nama Mempelai Wanita</span></h1>
+    <div class="to">Kepada Yth.<b id="guest">Tamu Undangan</b></div>
+    <p style="margin:6px 0 24px;font-size:.85rem">Tanpa mengurangi rasa hormat, kami mengundang Anda untuk hadir di hari bahagia kami.</p>
+    <button id="openBtn">Buka undangan</button>
+  </div>
+</div>
+
+<section id="hero">
+  <div class="small">Kami akan menikah</div>
+  <h1 class="names"><span data-k="p1">Nama Pria</span><i>&amp;</i><span data-k="w1">Nama Wanita</span></h1>
+  <span class="orn"></span>
+  <div class="date" data-k="dateText">Sabtu, 00 Bulan 0000</div>
+</section>
+
+<section>
+  <p class="quote">“Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu merasa tenteram kepadanya.”</p>
+  <div class="src">QS. Ar-Rum: 21</div>
+</section>
+
+<section class="alt"><div>
+  <h2>Mempelai</h2>
+  <p>Dengan memohon rahmat dan ridha Allah SWT, kami akan melangsungkan pernikahan putra-putri dari:</p>
+  <div class="person">
+    <div class="photo" id="ph1">Foto pria</div>
+    <h3 data-k="p1full">Nama Lengkap Mempelai Pria</h3>
+    <p>Putra dari Bapak <span data-k="p1dad">Nama Ayah</span><br>dan Ibu <span data-k="p1mom">Nama Ibu</span></p>
+  </div>
+  <div class="amp">&amp;</div>
+  <div class="person">
+    <div class="photo" id="ph2">Foto wanita</div>
+    <h3 data-k="w1full">Nama Lengkap Mempelai Wanita</h3>
+    <p>Putri dari Bapak <span data-k="w1dad">Nama Ayah</span><br>dan Ibu <span data-k="w1mom">Nama Ibu</span></p>
+  </div>
+</div></section>
+
+<section>
+  <h2>Menghitung hari</h2>
+  <div class="cd" aria-live="off"><div><b id="d">0</b><span>Hari</span></div><div><b id="h">0</b><span>Jam</span></div><div><b id="m">0</b><span>Menit</span></div><div><b id="s">0</b><span>Detik</span></div></div>
+</section>
+
+<section class="alt"><div>
+  <h2>Acara</h2>
+  <div class="card">
+    <h3>Akad Nikah</h3>
+    <div class="t" data-k="akadDate">Sabtu, 00 Bulan 0000</div>
+    <div class="t" data-k="akadTime">Pukul 00.00 WIB</div>
+    <span class="orn"></span>
+    <p><b style="color:var(--ink);font-weight:500" data-k="akadPlace">Nama Tempat</b><br><span data-k="akadAddr">Alamat lengkap lokasi akad</span></p>
+  </div>
+  <div class="card">
+    <h3>Resepsi</h3>
+    <div class="t" data-k="resDate">Sabtu, 00 Bulan 0000</div>
+    <div class="t" data-k="resTime">Pukul 00.00 WIB s.d. selesai</div>
+    <span class="orn"></span>
+    <p><b style="color:var(--ink);font-weight:500" data-k="resPlace">Nama Tempat</b><br><span data-k="resAddr">Alamat lengkap lokasi resepsi</span></p>
+  </div>
+  <a class="btn ghost" id="mapBtn" target="_blank" rel="noopener">Lihat lokasi di peta</a>
+</div></section>
+
+<section>
+  <h2>Galeri</h2>
+  <p>Potret perjalanan kami.</p>
+  <div class="grid" id="gal"></div>
+</section>
+
+<section class="alt"><div>
+  <h2>Konfirmasi kehadiran</h2>
+  <p>Mohon konfirmasi agar kami dapat menyiapkan segalanya dengan baik.</p>
+  <form id="rsvp">
+    <label>Nama<input id="rn" required autocomplete="name"></label>
+    <label>Kehadiran<select id="rs"><option>Hadir</option><option>Tidak hadir</option><option>Masih ragu</option></select></label>
+    <label>Jumlah tamu<input id="rj" type="number" min="1" max="10" value="1"></label>
+    <label>Ucapan dan doa<textarea id="rm" rows="3"></textarea></label>
+    <button type="submit">Kirim lewat WhatsApp</button>
+  </form>
+</div></section>
+
+<section>
+  <h2>Amplop digital</h2>
+  <p>Doa restu Anda adalah hadiah terbaik. Bila ingin berbagi kebahagiaan, dapat melalui:</p>
+  <div class="gift"><div><b data-k="bank1">Nama Bank / E-wallet</b><span data-k="acc1">0000000000</span><br><small data-k="own1">a.n. Nama Pemilik</small></div><button data-copy="acc1">Salin</button></div>
+  <div class="gift"><div><b data-k="bank2">Nama Bank / E-wallet</b><span data-k="acc2">0000000000</span><br><small data-k="own2">a.n. Nama Pemilik</small></div><button data-copy="acc2">Salin</button></div>
+</section>
+
+<footer>
+  <span class="orn"></span>
+  <p>Merupakan kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+  <p>Hormat kami,</p>
+  <div class="names"><span data-k="p1">Nama Pria</span> &amp; <span data-k="w1">Nama Wanita</span></div>
+</footer>
+
+<div id="toast" role="status"></div>
+
+<script>
+/* ====== ISI DATA DI SINI ====== */
+var C={
+  p1:"Burhan", w1:"Rike",
+  p1full:"Burhanudin", w1full:"Rike Fauzana",
+  p1dad:"Sahrial", p1mom:"Sahniwar", w1dad:"Yasmin (Alm.)", w1mom:"Zulenidar",
+  dateText:"Sabtu, 19 Desember 2026",
+  eventISO:"2026-12-19T08:00:00+07:00",   // tanggal & jam akad untuk hitung mundur
+  akadDate:"Sabtu, 19 Desember 2026", akadTime:"Pukul 08.00 WIB s.d. selesai", akadPlace:"Masjid Raya Darussalam", akadAddr:"Koto Anau",
+  resDate:"Sabtu, 19 Desember 2026", resTime:"Pukul 11.00 WIB s.d. selesai", resPlace:"Jorong Rumah Panjang", resAddr:"Nagari Salayo Tanang, Bukik Sileh",
+  mapUrl:"",                              // isi link Google Maps lokasi (kosong = tombol disembunyikan)
+  wa:"6281372855232",                     // nomor WhatsApp penerima RSVP
+  bank1:"DANA", acc1:"081372855232", own1:"a.n. Rike Fauzana",
+  bank2:"Bank BRI", acc2:"023101060531509", own2:"a.n. Rike Fauzana",
+  photoP:"burhan.jpg", photoW:"rike.jpg",                   // isi nama file foto, misalnya "burhan.jpg" (opsional)
+  gallery:["galeri1.jpg","galeri2.jpg","galeri3.jpg","galeri4.jpg","galeri5.jpg","galeri6.jpg"]                              // daftar nama file foto galeri (opsional)
+};
+/* ====== SELESAI ====== */
+
+document.querySelectorAll("[data-k]").forEach(function(e){var v=C[e.dataset.k];if(v)e.textContent=v});
+var mb=document.getElementById("mapBtn");if(C.mapUrl)mb.href=C.mapUrl;else mb.style.display="none";
+function toast(t){var e=document.getElementById("toast");e.textContent=t;e.className="on";setTimeout(function(){e.className=""},1800)}
+
+// nama tamu dari ?to=Nama-Tamu
+function setGuest(){try{var g=new URLSearchParams(location.search).get("to")||decodeURIComponent(location.hash.slice(1));if(g)document.getElementById("guest").textContent=g.replace(/-/g," ")}catch(e){}}
+setGuest();window.addEventListener("hashchange",setGuest);
+
+// foto
+function img(el,src){if(src){var i=document.createElement("img");i.src=src;i.alt="";el.textContent="";el.appendChild(i)}}
+img(document.getElementById("ph1"),C.photoP);img(document.getElementById("ph2"),C.photoW);
+var gal=document.getElementById("gal");
+if(C.gallery.length){for(var n=0;n<C.gallery.length;n++){var d=document.createElement("div");img(d,C.gallery[n]);gal.appendChild(d)}}else{gal.parentNode.style.display="none"}
+
+// buka undangan
+// animasi timbul saat scroll
+var RM=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;
+function startReveal(){
+ if(RM||!window.IntersectionObserver)return;
+ var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.15,rootMargin:"0px 0px -6% 0px"});
+ document.querySelectorAll(".rv").forEach(function(e){io.observe(e)})}
+if(!RM){document.documentElement.classList.add("js");
+ document.querySelectorAll("#hero>*,section h2,section>p,.alt>div>p,.alt>div>a,.src,.person>*,.amp,.cd div,.card,.gift,.grid div,form,footer>*").forEach(function(e){
+  e.classList.add("rv");
+  if(e.matches(".photo,.grid div,.cd div,.amp,#hero .names"))e.classList.add("zoom");
+  e.style.setProperty("--d",(Array.prototype.indexOf.call(e.parentNode.children,e)%4*.13)+"s")})}
+document.getElementById("openBtn").onclick=function(){document.getElementById("cover").classList.add("open");document.body.style.overflow="";window.scrollTo(0,0);setTimeout(startReveal,450)};
+document.body.style.overflow="hidden";
+
+// kelopak jatuh
+(function(){if(RM)return;var p=document.getElementById("petals");for(var i=0;i<12;i++){var e=document.createElement("i"),z=8+Math.random()*8;e.className=i%3?"r":"g";e.style.cssText="left:"+Math.random()*100+"%;width:"+z+"px;height:"+z*1.3+"px;animation-duration:"+(14+Math.random()*12)+"s;animation-delay:-"+Math.random()*20+"s;--x:"+(Math.random()*80-40)+"px";p.appendChild(e)}})();
+
+// hitung mundur
+var T=new Date(C.eventISO).getTime();
+function tick(){var x=Math.max(0,T-Date.now()),s=Math.floor(x/1000);
+ document.getElementById("d").textContent=Math.floor(s/86400);
+ document.getElementById("h").textContent=Math.floor(s%86400/3600);
+ document.getElementById("m").textContent=Math.floor(s%3600/60);
+ document.getElementById("s").textContent=s%60}
+tick();setInterval(tick,1000);
+
+// salin rekening
+document.querySelectorAll("[data-copy]").forEach(function(b){b.onclick=function(){
+ var t=C[b.dataset.copy];
+ try{navigator.clipboard.writeText(t).then(function(){toast("Nomor tersalin")},function(){toast("Salin manual: "+t)})}catch(e){toast("Salin manual: "+t)}}});
+
+// RSVP via WhatsApp
+document.getElementById("rsvp").onsubmit=function(e){e.preventDefault();
+ var m="Halo, saya "+rn.value+".\nKehadiran: "+rs.value+" ("+rj.value+" orang)\nUcapan: "+(rm.value||"-");
+ window.open("https://wa.me/"+C.wa+"?text="+encodeURIComponent(m),"_blank")};
+</script>
+</body>
+</html>
